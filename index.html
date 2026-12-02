@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belajar Mengenal Syirik: Definisi dan Pembagiannya | Akidah Kelas XII</title>
+  <!-- Google Fonts: Amiri (Nuansa Arab/Islami) & Plus Jakarta Sans (Modern & Mudah Dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================================================
+       1. VARIABEL WARNA & TEMA ISLAMI (HIJAU ZAMRUD, PUTIH, EMAS)
+       ========================================================================== */
+    :root {
+      --emerald-dark: #064e3b;
+      --emerald-primary: #047857;
+      --emerald-light: #10b981;
+      --emerald-soft: #ecfdf5;
+      --gold-primary: #d97706;
+      --gold-light: #f59e0b;
+      --gold-soft: #fef3c7;
+      --white: #ffffff;
+      --bg-page: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --shadow-sm: 0 2px 8px rgba(6, 78, 59, 0.08);
+      --shadow-md: 0 8px 24px rgba(6, 78, 59, 0.12);
+      --radius: 14px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+      background-image: radial-gradient(#04785712 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .arabic {
+      font-family: 'Amiri', serif;
+      font-size: 1.55rem;
+      line-height: 2.1;
+      direction: rtl;
+      text-align: right;
+      color: var(--emerald-dark);
+    }
+
+    /* ==========================================================================
+       2. HALAMAN PEMBUKA (LANDING / COVER PAGE)
+       ========================================================================== */
+    #landing-page {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald-primary) 65%, #065f46 100%);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Ornamen Geometris Islami Halus */
+    #landing-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f59e0b' stroke-opacity='0.14' stroke-width='1.5'%3E%3Cpolygon points='40,5 50,30 75,40 50,50 40,75 30,50 5,40 30,30'/%3E%3Crect x='20' y='20' width='40' height='40'/%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .landing-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(245, 158, 11, 0.45);
+      border-radius: 24px;
+      max-width: 760px;
+      width: 100%;
+      padding: 3rem 2.25rem;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+      animation: fadeUp 0.7s ease-out;
+    }
+
+    .bismillah {
+      font-family: 'Amiri', serif;
+      font-size: 1.85rem;
+      color: #fde68a;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-mapel {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid #fbbf24;
+      color: #fef3c7;
+      padding: 0.4rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .landing-card h1 {
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+      color: var(--white);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .landing-subtitle {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 580px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .teacher-box {
+      background: rgba(6, 78, 59, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 0.9rem 1.25rem;
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .teacher-box span {
+      font-size: 0.82rem;
+      color: #a7f3d0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .teacher-box strong {
+      font-size: 1.05rem;
+      color: var(--white);
+    }
+
+    .btn-start {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: var(--white);
+      border: none;
+      padding: 1rem 2.4rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.45);
+      transition: var(--transition);
+    }
+
+    .btn-start:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(217, 119, 6, 0.6);
+    }
+
+    /* ==========================================================================
+       3. STRUKTUR APLIKASI UTAMA & NAVIGASI
+       ========================================================================== */
+    #app-container {
+      display: none;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    header.topbar {
+      background: linear-gradient(90deg, var(--emerald-dark), var(--emerald-primary));
+      color: var(--white);
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-md);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--gold-light);
+      color: var(--emerald-dark);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+
+    .brand-title h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .brand-title p {
+      font-size: 0.8rem;
+      color: #a7f3d0;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-doc {
+      background: var(--gold-light);
+      color: var(--emerald-dark);
+      text-decoration: none;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: var(--transition);
+    }
+
+    .btn-doc:hover {
+      background: #fbbf24;
+      transform: translateY(-1px);
+    }
+
+    .btn-home {
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-home:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Bar Menu Navigasi */
+    nav.menu-nav {
+      background: var(--white);
+      border-bottom: 2px solid #e2e8f0;
+      padding: 0.65rem 1rem;
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      justify-content: flex-start;
+    }
+
+    @media (min-width: 960px) {
+      nav.menu-nav {
+        justify-content: center;
+      }
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1.5px solid transparent;
+      color: var(--text-muted);
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .nav-btn:hover {
+      background: var(--emerald-soft);
+      color: var(--emerald-primary);
+    }
+
+    .nav-btn.active {
+      background: var(--emerald-primary);
+      color: var(--white);
+      border-color: var(--emerald-dark);
+      box-shadow: 0 3px 10px rgba(4, 120, 87, 0.25);
+    }
+
+    /* Area Konten Utama */
+    main.content-area {
+      max-width: 1000px;
+      width: 100%;
+      margin: 1.75rem auto;
+      padding: 0 1.25rem 3rem;
+      flex: 1;
+    }
+
+    .section-panel {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .section-panel.active {
+      display: block;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #e2e8f0;
+    }
+
+    .section-header {
+      border-left: 5px solid var(--gold-light);
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-header h2 {
+      color: var(--emerald-dark);
+      font-size: 1.5rem;
+      font-weight: 800;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================================
+       4. KOMPONEN KHUSUS TIAP MENU
+       ========================================================================== */
+    /* Tujuan Pembelajaran */
+    .goal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .goal-item {
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+    }
+
+    .goal-num {
+      background: var(--emerald-primary);
+      color: var(--white);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Tab Sub-Materi */
+    .subtab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .subtab-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      color: var(--text-main);
+      transition: var(--transition);
+    }
+
+    .subtab-btn.active {
+      background: var(--gold-soft);
+      border-color: var(--gold-light);
+      color: #92400e;
+    }
+
+    .subtab-content {
+      display: none;
+    }
+
+    .subtab-content.active {
+      display: block;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .dalil-box {
+      background: linear-gradient(to right, #ecfdf5, #fffbeb);
+      border: 1px solid #fcd34d;
+      border-right: 5px solid var(--emerald-primary);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin: 1rem 0;
+    }
+
+    .dalil-box .surah-title {
+      font-weight: 700;
+      color: var(--gold-primary);
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .dalil-box .translation {
+      font-style: italic;
+      color: var(--text-main);
+      margin-top: 0.65rem;
+      font-size: 0.95rem;
+    }
+
+    /* Tabel Perbandingan & Klasifikasi */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0;
+    }
+
+    table.islamic-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    table.islamic-table th {
+      background: var(--emerald-dark);
+      color: var(--white);
+      text-align: left;
+      padding: 0.85rem 1rem;
+    }
+
+    table.islamic-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    table.islamic-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .info-callout {
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold-primary);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+    }
+
+    /* Video & Ilustrasi Visual */
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 2px solid var(--gold-light);
+      margin-bottom: 1.5rem;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .visual-diagram {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .diagram-card {
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-align: center;
+      background: #ffffff;
+      transition: var(--transition);
+    }
+
+    .diagram-card:hover {
+      border-color: var(--emerald-light);
+      transform: translateY(-3px);
+    }
+
+    .diagram-badge {
+      display: inline-block;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 0.65rem;
+    }
+
+    /* Kuis Interaktif */
+    .quiz-progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--emerald-soft);
+      padding: 0.85rem 1.2rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      font-weight: 600;
+      color: var(--emerald-dark);
+    }
+
+    .question-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 1.35rem;
+      margin-bottom: 1.25rem;
+      background: var(--white);
+    }
+
+    .question-text {
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 1rem;
+      color: var(--text-main);
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 0.8rem 1rem;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      background: #f8fafc;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--emerald-primary);
+      background: var(--emerald-soft);
+    }
+
+    .option-btn.correct {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #7f1d1d;
+      font-weight: 600;
+    }
+
+    .explanation-box {
+      display: none;
+      margin-top: 0.9rem;
+      padding: 0.9rem 1rem;
+      border-radius: 8px;
+      background: #f1f5f9;
+      border-left: 4px solid var(--emerald-primary);
+      font-size: 0.92rem;
+    }
+
+    .score-banner {
+      background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-primary));
+      color: var(--white);
+      padding: 2rem;
+      border-radius: 16px;
+      text-align: center;
+      margin-top: 1.5rem;
+      display: none;
+    }
+
+    .score-circle {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      color: var(--emerald-dark);
+      display: grid;
+      place-items: center;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin: 0 auto 1rem;
+      border: 4px solid var(--white);
+    }
+
+    /* Studi Kasus & Form Input */
+    .case-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--emerald-dark);
+      font-size: 0.94rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.75rem 0.95rem;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--emerald-primary);
+      box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.15);
+    }
+
+    textarea.form-control {
+      min-height: 95px;
+      resize: vertical;
+    }
+
+    /* Tombol Aksi & Navigasi Bawah */
+    .btn-primary {
+      background: var(--emerald-primary);
+      color: var(--white);
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      background: var(--emerald-dark);
+    }
+
+    .btn-gold {
+      background: var(--gold-primary);
+      color: var(--white);
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-gold:hover {
+      background: #b45309;
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--emerald-dark);
+      border: 1.5px solid var(--emerald-primary);
+      padding: 0.7rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-outline:hover {
+      background: var(--emerald-soft);
+    }
+
+    .bottom-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    /* Ringkasan Evaluasi */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-box {
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 12px;
+      padding: 1.1rem;
+      text-align: center;
+    }
+
+    .stat-box span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .stat-box strong {
+      font-size: 1.5rem;
+      color: var(--emerald-dark);
+    }
+
+    .status-msg {
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 10px;
+      display: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      background: var(--emerald-dark);
+      color: #a7f3d0;
+      font-size: 0.85rem;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. HALAMAN PEMBUKA
+       ======================================================================== -->
+  <section id="landing-page">
+    <div class="landing-card">
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+      <div class="badge-mapel">Mata Pelajaran Akidah Akhlak • Kelas XII SMA/MA</div>
+      <h1>BELAJAR MENGENAL SYIRIK:<br>DEFINISI DAN PEMBAGIANNYA</h1>
+      <p class="landing-subtitle">
+        Media Pembelajaran Interaktif Berbasis Problem Based Learning untuk Memperkokoh Kemurnian Tauhid dalam Kehidupan Sehari-hari.
+      </p>
+
+      <!-- EDIT IDENTITAS GURU DI SINI -->
+      <div class="teacher-box">
+        <span>Guru Pengampu Mata Pelajaran</span>
+        <strong id="display-teacher-name">Ust. Ahmad Fauzi, S.Pd.I., M.Pd.</strong>
+      </div>
+      <br>
+
+      <button class="btn-start" onclick="startLearning()">
+        <span>Mulai Belajar</span>
+        <span>➔</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       2. APLIKASI UTAMA
+       ======================================================================== -->
+  <div id="app-container">
+    <!-- Header Atas -->
+    <header class="topbar">
+      <div class="brand-title">
+        <div class="brand-icon">☪</div>
+        <div>
+          <h2>Mengenal Syirik & Pembagiannya</h2>
+          <p>Akidah Kelas XII SMA • Kemurnian Tauhid</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <!-- TOMBOL INTEGRASI GOOGLE DOKUMEN -->
+        <a id="google-doc-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-doc">
+          📄 Buka Materi Lengkap
+        </a>
+        <button class="btn-home" onclick="backToCover()">🏠 Halaman Depan</button>
+      </div>
+    </header>
+
+    <!-- Menu Navigasi Utama -->
+    <nav class="menu-nav" aria-label="Menu Pembelajaran">
+      <button class="nav-btn active" data-target="tujuan" onclick="switchMenu('tujuan', this)">🎯 Tujuan</button>
+      <button class="nav-btn" data-target="materi" onclick="switchMenu('materi', this)">📖 Materi</button>
+      <button class="nav-btn" data-target="video" onclick="switchMenu('video', this)">🎬 Video & Ilustrasi</button>
+      <button class="nav-btn" data-target="kuis" onclick="switchMenu('kuis', this)">📝 Kuis (15 Soal)</button>
+      <button class="nav-btn" data-target="kasus" onclick="switchMenu('kasus', this)">🔍 Studi Kasus</button>
+      <button class="nav-btn" data-target="refleksi" onclick="switchMenu('refleksi', this)">💭 Refleksi</button>
+      <button class="nav-btn" data-target="evaluasi" onclick="switchMenu('evaluasi', this)">📊 Evaluasi & Kirim</button>
+    </nav>
+
+    <main class="content-area">
+
+      <!-- ====================================================================
+           MENU 1: TUJUAN PEMBELAJARAN
+           ==================================================================== -->
+      <section id="sec-tujuan" class="section-panel active">
+        <div class="card">
+          <div class="section-header">
+            <h2>Tujuan Pembelajaran</h2>
+            <p>Setelah mengikuti rangkaian pembelajaran interaktif ini, peserta didik diharapkan mampu:</p>
+          </div>
+
+          <div class="goal-grid">
+            <div class="goal-item">
+              <div class="goal-num">1</div>
+              <div>
+                <strong>Menjelaskan Pengertian Syirik</strong>
+                <p>Memahami makna syirik secara bahasa, istilah syar'i, serta bahayanya dalam akidah Islam.</p>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-num">2</div>
+              <div>
+                <strong>Mengidentifikasi Pembagian Syirik</strong>
+                <p>Mengklasifikasikan jenis-jenis syirik beserta dalil Al-Qur'an yang mendasarinya.</p>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-num">3</div>
+              <div>
+                <strong>Membedakan Syirik Akbar & Asghar</strong>
+                <p>Menganalisis perbedaan mendasar antara syirik besar dan syirik kecil dari segi hukum dan dampaknya.</p>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-num">4</div>
+              <div>
+                <strong>Mengenali Contoh Perilaku Kesyirikan</strong>
+                <p>Mengidentifikasi praktik kesyirikan di masyarakat serta membedakannya dengan riya atau kekeliruan biasa.</p>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-num">5</div>
+              <div>
+                <strong>Menjaga Kemurnian Tauhid</strong>
+                <p>Menumbuhkan kesadaran dan komitmen untuk memurnikan ibadah hanya kepada Allah Swt.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="backToCover()">← Kembali ke Sampul</button>
+            <button class="btn-primary" onclick="goToMenu('materi')">Lanjut ke Materi ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 2: MATERI PEMBELAJARAN
+           ==================================================================== -->
+      <section id="sec-materi" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Materi Pembelajaran Sistematis</h2>
+            <p>Pelajari keempat pokok bahasan di bawah ini secara bertahap sebelum mengerjakan kuis dan studi kasus.</p>
+          </div>
+
+          <!-- Sub-navigasi Materi A, B, C, D -->
+          <div class="subtab-bar">
+            <button class="subtab-btn active" onclick="switchSubMateri('mat-a', this)">A. Pengertian Syirik</button>
+            <button class="subtab-btn" onclick="switchSubMateri('mat-b', this)">B. Pembagian Syirik</button>
+            <button class="subtab-btn" onclick="switchSubMateri('mat-c', this)">C. Bentuk-Bentuk Syirik</button>
+            <button class="subtab-btn" onclick="switchSubMateri('mat-d', this)">D. Contoh Sehari-hari</button>
+          </div>
+
+          <!-- MATERI A -->
+          <div id="mat-a" class="subtab-content active">
+            <h3>A. Pengertian Syirik dan Kedudukannya dalam Islam</h3>
+            <p style="margin-top:0.75rem;">
+              <strong>1. Secara Bahasa (Etimologi):</strong> Kata <em>syirik</em> berasal dari bahasa Arab <em>syarika - yasyraku - syirkan</em> (الشِّرْكُ) yang berarti <strong>menyekutukan, mencampurkan, atau menjadikan sekutu/tandingan</strong> bagi sesuatu.
+            </p>
+            <p style="margin-top:0.65rem;">
+              <strong>2. Secara Istilah (Terminologi):</strong> Syirik adalah perbuatan menyamakan selain Allah dengan Allah Swt. dalam perkara-perkara yang merupakan kekhususan bagi Allah, baik dalam aspek ketuhanan (<em>rububiyah</em>), peribadahan (<em>uluhiyah</em>), maupun nama dan sifat-sifat-Nya (<em>asma wa sifat</em>).
+            </p>
+            <p style="margin-top:0.65rem;">
+              <strong>3. Kedudukan Syirik dalam Ajaran Islam:</strong> Syirik merupakan <strong>dosa besar yang paling berat</strong> dan kezaliman yang paling agung. Syirik adalah lawan langsung dari <em>tauhid</em> yang menjadi inti ajaran seluruh para nabi dan rasul.
+            </p>
+
+            <div class="dalil-box">
+              <div class="surah-title">Dalil 1: QS. Luqman [31]: 13 (Syirik sebagai Kezaliman Besar)</div>
+              <div class="arabic">وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ</div>
+              <div class="translation">
+                "Dan (ingatlah) ketika Luqman berkata kepada anaknya, ketika dia memberi pelajaran kepadanya, 'Wahai anakku! Janganlah engkau mempersekutukan Allah, sesungguhnya mempersekutukan (Allah) adalah benar-benar kezaliman yang besar.'"
+              </div>
+            </div>
+
+            <div class="dalil-box">
+              <div class="surah-title">Dalil 2: QS. An-Nisa [4]: 48 (Dosa Syirik Tidak Diampuni Jika Tidak Bertobat)</div>
+              <div class="arabic">إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ ۚ وَمَنْ يُشْرِكْ بِاللَّهِ فَقَدِ افْتَرَىٰ إِثْمًا عَظِيمًا</div>
+              <div class="translation">
+                "Sesungguhnya Allah tidak akan mengampuni (dosa) karena mempersekutukan-Nya (syirik), dan Dia mengampuni apa (dosa) yang selain (syirik) itu bagi siapa yang Dia kehendaki. Barang siapa mempersekutukan Allah, maka sungguh, dia telah berbuat dosa yang besar."
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI B -->
+          <div id="mat-b" class="subtab-content">
+            <h3>B. Pembagian Syirik: Syirik Akbar dan Syirik Asghar</h3>
+            <p style="margin-top:0.5rem;">Para ulama Ahlussunnah wal Jamaah membagi syirik menjadi dua tingkatan utama:</p>
+
+            <div class="table-wrap">
+              <table class="islamic-table">
+                <thead>
+                  <tr>
+                    <th style="width:20%;">Aspek</th>
+                    <th style="width:40%;">Syirik Akbar (Syirik Besar)</th>
+                    <th style="width:40%;">Syirik Asghar (Syirik Kecil)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Pengertian</strong></td>
+                    <td>Menjadikan tandingan bagi Allah dalam ibadah, ketaatan, atau keyakinan bahwa selain Allah memiliki kekuasaan mutlak mengatur alam.</td>
+                    <td>Segala ucapan atau perbuatan yang disebut syirik dalam dalil syar'i atau menjadi perantara menuju syirik besar, namun belum sampai menyamakan makhluk dengan Allah secara mutlak.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Karakteristik & Hukum</strong></td>
+                    <td>
+                      • Mengeluarkan pelakunya dari Islam (murtad).<br>
+                      • Menghapus seluruh amal kebaikan.<br>
+                      • Kekal di neraka jika wafat sebelum bertobat nasuha.
+                    </td>
+                    <td>
+                      • Tidak mengeluarkan pelakunya dari Islam, tetapi mengurangi kesempurnaan tauhid.<br>
+                      • Menghapus pahala amal yang tercampuri syirik tersebut.<br>
+                      • Termasuk dosa besar yang tetap wajib ditobati.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Contoh Relevan</strong></td>
+                    <td>Berdoa meminta pertolongan kepada penghuni kubur, menyembelih hewan kurban untuk jin penjaga gunung, meyakini dukun mengetahui ilmu gaib secara mutlak.</td>
+                    <td>Riya (pamer ibadah agar dipuji manusia), bersumpah dengan nama selain Allah (misal: "Demi langit dan bumi"), memakai jimat dengan keyakinan jimat itu sekadar sebab padahal Allah tidak menjadikannya sebab.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- MATERI C -->
+          <div id="mat-c" class="subtab-content">
+            <h3>C. Bentuk-Bentuk Syirik dalam Akidah Ahlussunnah wal Jamaah</h3>
+            <p style="margin-top:0.5rem;">Berdasarkan pembagian tauhid yang tiga, penyimpangan kesyirikan juga terbagi menjadi tiga bentuk:</p>
+
+            <div class="goal-grid" style="margin-top:1rem;">
+              <div class="diagram-card" style="text-align:left;">
+                <span class="diagram-badge" style="background:#dcfce7; color:#166534;">1. Syirik dalam Rububiyah</span>
+                <p><strong>Konsep:</strong> Meyakini ada pencipta, pemberi rezeki, pengatur alam semesta, atau pemberi manfaat dan mudarat secara mandiri selain Allah Swt.</p>
+                <p style="margin-top:0.5rem;"><strong>Contoh:</strong> Meyakini bahwa bintang/zodiak menentukan nasib manusia, atau meyakini benda keramat mampu menolak bala dengan kekuatannya sendiri.</p>
+              </div>
+
+              <div class="diagram-card" style="text-align:left;">
+                <span class="diagram-badge" style="background:#fef3c7; color:#92400e;">2. Syirik dalam Uluhiyah</span>
+                <p><strong>Konsep:</strong> Memalingkan bentuk ibadah (doa, sujud, nazar, sembelihan, tawakal, cinta penuh) kepada selain Allah Swt.</p>
+                <p style="margin-top:0.5rem;"><strong>Contoh:</strong> Berdoa memohon kelulusan ujian kepada arwah leluhur, memberikan sesajen kepada laut agar hasil panen melimpah, atau beribadah demi pujian manusia (riya).</p>
+              </div>
+
+              <div class="diagram-card" style="text-align:left;">
+                <span class="diagram-badge" style="background:#e0f2fe; color:#075985;">3. Syirik dalam Asma wa Sifat</span>
+                <p><strong>Konsep:</strong> Menyamakan sifat-sifat Allah yang Maha Sempurna dengan sifat makhluk, atau memberikan sifat khusus Allah kepada makhluk.</p>
+                <p style="margin-top:0.5rem;"><strong>Contoh:</strong> Meyakini ada manusia atau peramal yang memiliki sifat <em>Al-'Alim</em> (Maha Mengetahui segala hal gaib masa depan secara mutlak).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- MATERI D -->
+          <div id="mat-d" class="subtab-content">
+            <h3>D. Contoh dalam Kehidupan Sehari-hari & Sikap Bijak dalam Bermasyarakat</h3>
+            
+            <ul style="margin: 0.75rem 0 1rem 1.25rem;">
+              <li style="margin-bottom:0.5rem;">
+                <strong>Mempercayai benda berkekuatan gaib mandiri:</strong> Memakai cincin batu akik, keris, atau rajah dengan keyakinan benda tersebut otomatis membuat tubuh kebal atau melancarkan rezeki tanpa kehendak Allah.
+              </li>
+              <li style="margin-bottom:0.5rem;">
+                <strong>Ibadah demi pujian manusia (Riya):</strong> Seseorang rajin bersedekah atau memperbagus bacaan salatnya semata-mata agar dipuji saleh oleh teman atau warganet di media sosial.
+              </li>
+              <li style="margin-bottom:0.5rem;">
+                <strong>Menggantungkan harapan mutlak kepada selain Allah:</strong> Datang ke "orang pintar" untuk meminta jodoh atau jabatan, lalu hatinya bergantung penuh pada ramalan tersebut melebihi tawakalnya kepada Allah.
+              </li>
+            </ul>
+
+            <div class="info-callout">
+              <strong>Penting! Membedakan Syirik, Riya, dan Perilaku Keliru (Adab Bermasyarakat):</strong><br>
+              Seorang pelajar Muslim tidak boleh mudah menjatuhkan vonis kafir/musyrik (<em>takfir</em>) kepada sesama Muslim:
+              <ol style="margin:0.5rem 0 0 1.25rem;">
+                <li><strong>Syirik Akbar:</strong> Berkaitan dengan keyakinan dan penyembahan mutlak kepada selain Allah (misal: menyembah berhala atau memohon kepada jin).</li>
+                <li><strong>Riya (Syirik Asghar):</strong> Masalah niat di dalam hati saat beribadah kepada Allah agar dilihat manusia. Hanya Allah dan pelakunya yang mengetahui niat tersebut, sehingga kita dilarang menuduh orang lain riya.</li>
+                <li><strong>Perilaku Sekadar Keliru / Ikhtiar Lahiriah:</strong> Menggunakan obat medis, belajar giat untuk ujian, atau menyimpan benda kenangan keluarga tanpa keyakinan gaib bukanlah syirik, melainkan ikhtiar wajar yang diperintahkan Islam selama hati tetap bertawakal kepada Allah Swt.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('tujuan')">← Kembali ke Tujuan</button>
+            <button class="btn-primary" onclick="goToMenu('video')">Lanjut ke Video & Ilustrasi ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 3: VIDEO DAN ILUSTRASI
+           ==================================================================== -->
+      <section id="sec-video" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Video Pembelajaran & Ilustrasi Visual</h2>
+            <p>Simak penjelasan video berikut dan perhatikan bagan klasifikasi syirik untuk memperkuat pemahamanmu.</p>
+          </div>
+
+          <!-- TEMPAT VIDEO PEMBELAJARAN (Ganti URL YouTube Embed di atribut src jika diperlukan) -->
+          <div class="video-wrapper">
+            <iframe 
+              id="learning-video"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+              title="Video Pembelajaran Akidah: Mengenal Syirik"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1.5rem;">
+            *Catatan untuk Guru: Anda dapat mengganti tautan video di atas pada variabel <code>VIDEO_EMBED_URL</code> di bagian bawah kode HTML.
+          </p>
+
+          <h3>Ilustrasi Visual: Peta Konsep Bahaya & Pembagian Syirik</h3>
+          <div class="visual-diagram">
+            <div class="diagram-card">
+              <div class="diagram-badge" style="background:var(--emerald-soft); color:var(--emerald-dark);">TAUHID (Inti Islam)</div>
+              <h4>Memurnikan Ibadah</h4>
+              <p style="font-size:0.9rem; margin-top:0.5rem;">Menjadikan Allah satu-satunya tujuan ibadah, tempat bergantung, dan sumber pertolongan.</p>
+            </div>
+            <div class="diagram-card">
+              <div class="diagram-badge" style="background:#fee2e2; color:#991b1b;">SYIRIK AKBAR</div>
+              <h4>Membatalkan Tauhid</h4>
+              <p style="font-size:0.9rem; margin-top:0.5rem;">Menyekutukan Allah secara nyata dalam ibadah & keyakinan. Menghapus seluruh amal.</p>
+            </div>
+            <div class="diagram-card">
+              <div class="diagram-badge" style="background:var(--gold-soft); color:#92400e;">SYIRIK ASGHAR</div>
+              <h4>Mengurangi Tauhid</h4>
+              <p style="font-size:0.9rem; margin-top:0.5rem;">Seperti riya, sum'ah, & sumpah selain Allah. Menghapus pahala amal yang terkait.</p>
+            </div>
+          </div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('materi')">← Kembali ke Materi</button>
+            <button class="btn-primary" onclick="goToMenu('kuis')">Lanjut ke Kuis Interaktif ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 4: KUIS INTERAKTIF (15 SOAL PILIHAN GANDA)
+           ==================================================================== -->
+      <section id="sec-kuis" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Kuis Interaktif Akidah (15 Soal)</h2>
+            <p>Pilih salah satu jawaban yang paling tepat. Umpan balik dan pembahasan akan langsung muncul setelah kamu menjawab.</p>
+          </div>
+
+          <div class="quiz-progress">
+            <span id="quiz-answered-count">Terjawab: 0 / 15 Soal</span>
+            <span id="quiz-live-score">Skor Sementara: 0</span>
+          </div>
+
+          <!-- Kontainer Daftar 15 Soal (Di-render otomatis oleh JavaScript) -->
+          <div id="quiz-container"></div>
+
+          <div style="text-align:center; margin-top:1.25rem;">
+            <button class="btn-gold" onclick="finishQuiz()">Hitung Nilai Akhir Kuis</button>
+            <button class="btn-outline" onclick="resetQuiz()" style="margin-left:0.5rem;">Ulangi Kuis</button>
+          </div>
+
+          <!-- Hasil Nilai Akhir & Motivasi -->
+          <div id="quiz-result-banner" class="score-banner">
+            <div class="score-circle" id="final-score-display">0</div>
+            <h3 id="result-title">Hasil Kuis Anda</h3>
+            <p id="result-stats" style="margin:0.5rem 0;">Benar: 0 dari 15 soal</p>
+            <p id="result-motivation" style="font-style:italic; color:#fde68a; max-width:600px; margin:0.75rem auto 0;"></p>
+          </div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('video')">← Kembali ke Video</button>
+            <button class="btn-primary" onclick="goToMenu('kasus')">Lanjut ke Studi Kasus ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 5: STUDI KASUS (PROBLEM BASED LEARNING)
+           ==================================================================== -->
+      <section id="sec-kasus" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Analisis Studi Kasus (Problem Based Learning)</h2>
+            <p>Bacalah 3 kasus kehidupan sehari-hari berikut, lalu tuliskan hasil analisismu secara kritis dan santun.</p>
+          </div>
+
+          <!-- STUDI KASUS 1 -->
+          <div class="case-box">
+            <h4>Studi Kasus 1: Jimat Kelulusan Ujian</h4>
+            <p style="margin-top:0.4rem;">
+              Menjelang ujian seleksi masuk perguruan tinggi, Raka merasa sangat cemas. Seorang kenalan memberinya secarik kertas bertuliskan rajah tertentu yang dilipat dalam dompet dan berkata, <em>"Simpan kertas ini saat ujian, kekuatannya akan menjamin kamu lulus dengan nilai tinggi."</em> Raka pun meyakini kertas itu mampu menolongnya tanpa perlu berdoa lagi kepada Allah.
+            </p>
+          </div>
+          <div class="form-group">
+            <label for="case1-answer">Analisis Kasus 1 (Identifikasi masalah, konsep Akidah terkait, alasan dalil/materi, serta kesimpulan & solusi):</label>
+            <textarea id="case1-answer" class="form-control" placeholder="Tuliskan identifikasi masalah, jenis syirik yang berkaitan, alasan berdasarkan materi, serta solusi untuk Raka..."></textarea>
+          </div>
+
+          <!-- STUDI KASUS 2 -->
+          <div class="case-box" style="margin-top:1.5rem;">
+            <h4>Studi Kasus 2: Konten Ibadah di Media Sosial</h4>
+            <p style="margin-top:0.4rem;">
+              Nadia rutin melaksanakan salat tahajud dan bersedekah setiap pekan. Namun, ia selalu merekam momen tersebut dan mengunggahnya ke media sosial dengan niat utama agar teman-teman sekolahnya menganggapnya sebagai siswi paling salehah dan memuji kebaikannya di kolom komentar.
+            </p>
+          </div>
+          <div class="form-group">
+            <label for="case2-answer">Analisis Kasus 2 (Identifikasi masalah, konsep Akidah terkait, alasan dalil/materi, serta kesimpulan & solusi):</label>
+            <textarea id="case2-answer" class="form-control" placeholder="Tuliskan perbedaan kasus ini dengan syirik akbar, konsep syirik asghar/riya, dampak terhadap amal, serta solusi memperbaiki niat..."></textarea>
+          </div>
+
+          <!-- STUDI KASUS 3 -->
+          <div class="case-box" style="margin-top:1.5rem;">
+            <h4>Studi Kasus 3: Ritual Sesajen Sebelum Pembangunan Gedung</h4>
+            <p style="margin-top:0.4rem;">
+              Sebuah panitia pembangunan mengadakan ritual menyembelih kambing dan menanam kepalanya di sudut lahan proyek dengan tujuan dipersembahkan kepada "penunggu gaib tanah" agar tidak marah dan tidak mencelakakan para pekerja bangunan.
+            </p>
+          </div>
+          <div class="form-group">
+            <label for="case3-answer">Analisis Kasus 3 (Identifikasi masalah, konsep Akidah terkait, alasan dalil/materi, serta kesimpulan & solusi):</label>
+            <textarea id="case3-answer" class="form-control" placeholder="Tuliskan analisis bentuk syirik (uluhiyah/rububiyah), hukumnya dalam Islam, dan bagaimana cara memohon keselamatan proyek yang sesuai syariat..."></textarea>
+          </div>
+
+          <button class="btn-gold" onclick="saveCaseStudies()">Simpan Analisis Studi Kasus</button>
+          <div id="case-save-msg" class="status-msg" style="background:#dcfce7; color:#166534;"></div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('kuis')">← Kembali ke Kuis</button>
+            <button class="btn-primary" onclick="goToMenu('refleksi')">Lanjut ke Refleksi ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 6: REFLEKSI DIRI
+           ==================================================================== -->
+      <section id="sec-refleksi" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Refleksi Pembelajaran</h2>
+            <p>Renungkan dan tuliskan jawaban jujurmu berdasarkan proses belajar yang telah kamu lalui hari ini.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="ref-1">1. Apa pemahaman baru yang saya dapatkan setelah mempelajari materi tentang syirik dan pembagiannya?</label>
+            <textarea id="ref-1" class="form-control" placeholder="Tuliskan pemahaman baru yang paling berkesan..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="ref-2">2. Mengapa seorang Muslim harus menjaga kemurnian tauhid sepanjang hidupnya?</label>
+            <textarea id="ref-2" class="form-control" placeholder="Jelaskan urgensi menjaga kemurnian tauhid bagi keselamatan dunia dan akhirat..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="ref-3">3. Bagaimana cara nyata yang akan saya lakukan untuk menghindari perilaku yang dapat merusak tauhid?</label>
+            <textarea id="ref-3" class="form-control" placeholder="Tuliskan langkah konkret dalam kehidupan sehari-hari..."></textarea>
+          </div>
+
+          <button class="btn-gold" onclick="saveReflection()">Simpan Hasil Refleksi</button>
+          <div id="ref-save-msg" class="status-msg" style="background:#dcfce7; color:#166534;"></div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('kasus')">← Kembali ke Studi Kasus</button>
+            <button class="btn-primary" onclick="goToMenu('evaluasi')">Lanjut ke Evaluasi & Kirim ➔</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           MENU 7: EVALUASI & KIRIM KE GOOGLE SPREADSHEET
+           ==================================================================== -->
+      <section id="sec-evaluasi" class="section-panel">
+        <div class="card">
+          <div class="section-header">
+            <h2>Evaluasi & Pengiriman Hasil Belajar</h2>
+            <p>Lengkapi identitasmu, periksa rekapitulasi nilai kuis serta refleksi, lalu kirimkan ke Google Spreadsheet guru.</p>
+          </div>
+
+          <!-- Ringkasan Nilai Otomatis -->
+          <div class="summary-grid">
+            <div class="stat-box">
+              <span>Nilai Akhir Kuis</span>
+              <strong id="eval-score">0</strong>
+            </div>
+            <div class="stat-box">
+              <span>Jawaban Benar</span>
+              <strong id="eval-correct">0 / 15</strong>
+            </div>
+            <div class="stat-box">
+              <span>Status Studi Kasus</span>
+              <strong id="eval-case-status" style="font-size:1.1rem;">Belum Diisi</strong>
+            </div>
+            <div class="stat-box">
+              <span>Status Refleksi</span>
+              <strong id="eval-ref-status" style="font-size:1.1rem;">Belum Diisi</strong>
+            </div>
+          </div>
+
+          <!-- Form Identitas Peserta Didik -->
+          <div class="form-group">
+            <label for="student-name">Nama Lengkap Peserta Didik *</label>
+            <input type="text" id="student-name" class="form-control" placeholder="Contoh: Muhammad Rayhan Pratama" required />
+          </div>
+
+          <div class="form-group">
+            <label for="student-class">Kelas *</label>
+            <input type="text" id="student-class" class="form-control" placeholder="Contoh: XII IPA 2 / XII IPS 1" required />
+          </div>
+
+          <div class="form-group">
+            <label for="eval-date">Tanggal Pengerjaan</label>
+            <input type="text" id="eval-date" class="form-control" readonly />
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.25rem;">
+            <button id="btn-submit-sheet" class="btn-primary" onclick="submitToGoogleSheets()">
+              📤 Kirim Hasil Pembelajaran ke Guru
+            </button>
+            <a id="google-sheet-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline" style="text-decoration:none;">
+              📊 Lihat Rekap Spreadsheet
+            </a>
+          </div>
+
+          <div id="submit-status" class="status-msg"></div>
+
+          <div class="bottom-nav">
+            <button class="btn-outline" onclick="goToMenu('refleksi')">← Kembali ke Refleksi</button>
+            <button class="btn-outline" onclick="backToCover()">Selesai & Ke Halaman Utama</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Media Pembelajaran Interaktif Akidah Kelas XII SMA • Menjaga Kemurnian Tauhid
+    </footer>
+  </div>
+
+  <!-- ========================================================================
+       3. LOGIKA JAVASCRIPT & KONFIGURASI GURU
+       ======================================================================== -->
+  <script>
+    /* ========================================================================
+       KONFIGURASI GURU (SILAKAN UBAH SESUAI KEBUTUHAN)
+       ======================================================================== */
+    const CONFIG = {
+      NAMA_GURU: "Ust. Ahmad Fauzi, S.Pd.I., M.Pd.",
+      // Ganti dengan Link Google Dokumen materi lengkap (pastikan akses: Siapa saja yang memiliki link dapat melihat)
+      LINK_GOOGLE_DOKUMEN: "https://docs.google.com/document/d/GANTI_DENGAN_ID_DOKUMEN_ANDA/view",
+      // Ganti dengan Link Google Spreadsheet hasil evaluasi
+      LINK_GOOGLE_SPREADSHEET: "https://docs.google.com/spreadsheets/d/GANTI_DENGAN_ID_SPREADSHEET_ANDA/edit",
+      // Ganti dengan URL Web App hasil Deploy Google Apps Script
+      URL_WEB_APP_SCRIPT: "https://script.google.com/macros/s/GANTI_DENGAN_ID_WEB_APP_ANDA/exec",
+      // Ganti dengan URL Embed YouTube video pembelajaran
+      VIDEO_EMBED_URL: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    };
+
+    // Terapkan konfigurasi saat halaman dimuat
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("display-teacher-name").textContent = CONFIG.NAMA_GURU;
+      document.getElementById("google-doc-link").href = CONFIG.LINK_GOOGLE_DOKUMEN;
+      document.getElementById("google-sheet-link").href = CONFIG.LINK_GOOGLE_SPREADSHEET;
+      document.getElementById("learning-video").src = CONFIG.VIDEO_EMBED_URL;
+      
+      // Set tanggal hari ini secara otomatis
+      const today = new Date();
+      document.getElementById("eval-date").value = today.toLocaleDateString("id-ID", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+      });
+
+      renderQuiz();
+    });
+
+    /* ========================================================================
+       NAVIGASI HALAMAN & TAB
+       ======================================================================== */
+    function startLearning() {
+      document.getElementById("landing-page").style.display = "none";
+      document.getElementById("app-container").style.display = "flex";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function backToCover() {
+      document.getElementById("app-container").style.display = "none";
+      document.getElementById("landing-page").style.display = "flex";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function switchMenu(targetId, btnElement) {
+      document.querySelectorAll(".section-panel").forEach(sec => sec.classList.remove("active"));
+      document.querySelectorAll(".nav-btn").forEach(btn => btn.classList.remove("active"));
+
+      document.getElementById("sec-" + targetId).classList.add("active");
+      if (btnElement) btnElement.classList.add("active");
+
+      if (targetId === "evaluasi") {
+        updateEvaluationSummary();
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function goToMenu(targetId) {
+      const targetBtn = document.querySelector(`.nav-btn[data-target="${targetId}"]`);
+      switchMenu(targetId, targetBtn);
+    }
+
+    function switchSubMateri(subId, btnElement) {
+      document.querySelectorAll(".subtab-content").forEach(c => c.classList.remove("active"));
+      document.querySelectorAll(".subtab-btn").forEach(b => b.classList.remove("active"));
+
+      document.getElementById(subId).classList.add("active");
+      btnElement.classList.add("active");
+    }
+
+    /* ========================================================================
+       BANK SOAL KUIS INTERAKTIF (15 SOAL PILIHAN GANDA)
+       ======================================================================== */
+    const quizQuestions = [
+      {
+        q: "1. Secara bahasa (etimologi), kata 'syirik' berasal dari bahasa Arab yang memiliki arti...",
+        options: [
+          "Menyucikan dan mengesakan",
+          "Menyekutukan atau menjadikan tandingan",
+          "Mengingkari nikmat secara tersembunyi",
+          "Meninggalkan kewajiban ibadah"
+        ],
+        answer: 1,
+        explanation: "Secara bahasa, syirik (الشِّرْكُ) berarti menyekutukan, mencampurkan, atau menjadikan sekutu/tandingan bagi sesuatu."
+      },
+      {
+        q: "2. Dalam QS. Luqman ayat 13, nasihat pertama Luqman kepada anaknya adalah larangan berbuat syirik karena syirik disebut sebagai...",
+        options: [
+          "Perbuatan yang sia-sia di dunia",
+          "Kezaliman yang sangat besar (azhim)",
+          "Penghalang masuknya rezeki",
+          "Kesalahan kecil yang mudah terhapus"
+        ],
+        answer: 1,
+        explanation: "Dalam QS. Luqman: 13 ditegaskan: 'Innas-syirka lazhulmun azhim' (Sesungguhnya mempersekutukan Allah adalah benar-benar kezaliman yang besar)."
+      },
+      {
+        q: "3. Berdasarkan QS. An-Nisa ayat 48, bagaimana kedudukan dosa syirik dibandingkan dosa-dosa lainnya apabila pelakunya wafat sebelum bertobat?",
+        options: [
+          "Sama dengan dosa meninggalkan salat sunnah",
+          "Dapat ditebus dengan sedekah harta yang banyak",
+          "Tidak akan diampuni oleh Allah Swt.",
+          "Diampuni secara otomatis pada hari kiamat"
+        ],
+        answer: 2,
+        explanation: "QS. An-Nisa: 48 menyatakan bahwa Allah tidak mengampuni dosa syirik (jika terbawa mati tanpa tobat), sedangkan dosa selain syirik diampuni bagi siapa yang Dia kehendaki."
+      },
+      {
+        q: "4. Berikut ini yang merupakan dampak hukum dari perbuatan Syirik Akbar adalah...",
+        options: [
+          "Hanya mengurangi pahala ibadah wajib",
+          "Mengeluarkan pelakunya dari Islam dan menghapus seluruh amal",
+          "Tidak memengaruhi status keislaman seseorang",
+          "Diampuni tanpa perlu mengucapkan istighfar"
+        ],
+        answer: 1,
+        explanation: "Syirik Akbar mengeluarkan pelakunya dari agama Islam (murtad) dan menghapus seluruh amal kebaikan yang pernah dikerjakan (QS. Az-Zumar: 65)."
+      },
+      {
+        q: "5. Seseorang meyakini bahwa ada bintang atau zodiak tertentu yang mengatur nasib dan menurunkan hujan secara mandiri tanpa kehendak Allah. Perbuatan ini termasuk...",
+        options: [
+          "Syirik dalam Rububiyah",
+          "Syirik dalam Uluhiyah",
+          "Syirik Khafi ringan",
+          "Ikhtiar ilmiah yang dibolehkan"
+        ],
+        answer: 0,
+        explanation: "Mengatur alam semesta, menurunkan hujan, dan menentukan nasib adalah kekhususan Rububiyah Allah. Meyakini makhluk mampu melakukannya secara mandiri adalah syirik dalam Rububiyah."
+      },
+      {
+        q: "6. Memalingkan bentuk ibadah seperti doa, nazar, sujud, atau menyembelih hewan kurban untuk selain Allah Swt. termasuk dalam kategori...",
+        options: [
+          "Syirik dalam Asma wa Sifat",
+          "Syirik dalam Uluhiyah",
+          "Riya dalam muamalah",
+          "Kekeliruan tata cara adat"
+        ],
+        answer: 1,
+        explanation: "Tauhid Uluhiyah adalah mengesakan Allah dalam peribadahan. Memalingkan ibadah kepada selain Allah adalah syirik dalam Uluhiyah."
+      },
+      {
+        q: "7. Meyakini bahwa seorang peramal atau dukun memiliki pengetahuan mutlak tentang seluruh perkara gaib di masa depan termasuk bentuk penyimpangan...",
+        options: [
+          "Syirik dalam Asma wa Sifat",
+          "Syirik dalam muamalah",
+          "Ketaatan kepada sesama manusia",
+          "Tawakal yang benar"
+        ],
+        answer: 0,
+        explanation: "Sifat Maha Mengetahui hal gaib secara mutlak (Al-'Alim) hanya milik Allah Swt. Menyamakan sifat makhluk dengan sifat khusus Allah termasuk syirik dalam Asma wa Sifat."
+      },
+      {
+        q: "8. Manakah di bawah ini yang termasuk contoh perbuatan Syirik Asghar (syirik kecil)?",
+        options: [
+          "Menyembah patung berhala di tempat keramat",
+          "Memperbagus bacaan salat agar dipuji oleh orang di sebelahnya (riya)",
+          "Berdoa meminta keselamatan kepada ruh leluhur",
+          "Menyakini bahwa Allah tidak menciptakan alam semesta"
+        ],
+        answer: 1,
+        explanation: "Riya (memamerkan ibadah agar dipuji manusia) dikategorikan oleh Rasulullah saw. sebagai syirik kecil (syirik asghar)."
+      },
+      {
+        q: "9. Bagaimana pengaruh Syirik Asghar (seperti riya) terhadap amal ibadah seorang Muslim?",
+        options: [
+          "Menghapus seluruh amal ibadah seumur hidup",
+          "Menghapus pahala amal yang tercampuri riya tersebut",
+          "Membuat pelakunya langsung keluar dari Islam",
+          "Tidak berpengaruh apa-apa terhadap pahala"
+        ],
+        answer: 1,
+        explanation: "Syirik asghar tidak menghapus seluruh amal seumur hidup, melainkan menggugurkan pahala dari amal yang tercampuri sifat riya tersebut."
+      },
+      {
+        q: "10. Mengucapkan sumpah dengan menyebut nama selain Allah, seperti 'Demi langit dan bumi' atau 'Demi nyawa orang tuaku', dalam kajian Akidah termasuk...",
+        options: [
+          "Bentuk penghormatan yang dianjurkan",
+          "Syirik Asghar dalam ucapan",
+          "Syirik Akbar yang membatalkan nikah",
+          "Kalimat thayyibah"
+        ],
+        answer: 1,
+        explanation: "Rasulullah saw. bersabda bahwa barang siapa bersumpah dengan selain nama Allah, maka ia telah berbuat syirik (termasuk syirik asghar dalam lafaz)."
+      },
+      {
+        q: "11. Menggunakan jimat atau rajah dengan keyakinan bahwa benda tersebut hanyalah 'sebab' keberuntungan, padahal syariat maupun akal sehat tidak menjadikannya sebab, dihukumi sebagai...",
+        options: [
+          "Syirik Asghar",
+          "Syirik Akbar",
+          "Sunnah muakkadah",
+          "Ikhtiar medis"
+        ],
+        answer: 0,
+        explanation: "Jika meyakini jimat hanya sebagai sebab (padahal bukan sebab syar'i/ilmiah), hukumnya Syirik Asghar. Namun jika meyakini jimat itu memberi manfaat secara mandiri tanpa Allah, menjadi Syirik Akbar."
+      },
+      {
+        q: "12. Seorang pelajar sakit demam lalu minum obat dari dokter sambil berdoa memohon kesembuhan kepada Allah. Sikap pelajar tersebut termasuk...",
+        options: [
+          "Syirik karena bergantung pada obat",
+          "Ikhtiar syar'i yang selaras dengan tauhid",
+          "Syirik asghar dalam pengobatan",
+          "Riya di hadapan dokter"
+        ],
+        answer: 1,
+        explanation: "Berobat menggunakan sebab ilmiah/medis yang jelas sambil bertawakal penuh kepada Allah Swt. adalah ikhtiar yang diperintahkan Islam dan bukan kesyirikan."
+      },
+      {
+        q: "13. Mengapa seorang Muslim dilarang mudah menuduh orang lain berbuat 'riya' atau 'musyrik' tanpa dasar ilmu yang jelas?",
+        options: [
+          "Karena niat hati hanya diketahui Allah dan tuduhan tanpa bukti dapat menimbulkan fitnah",
+          "Karena perbuatan syirik tidak perlu diingatkan",
+          "Karena semua perbuatan manusia pasti benar",
+          "Karena riya adalah perbuatan terpuji"
+        ],
+        answer: 0,
+        explanation: "Riya berkaitan dengan niat tersembunyi di hati, dan vonis kafir/musyrik memiliki konsekuensi hukum berat. Islam mengajarkan menasihati dengan hikmah, bukan mudah menghakimi."
+      },
+      {
+        q: "14. Perbedaan mendasar antara Syirik Akbar dan Syirik Asghar terletak pada...",
+        options: [
+          "Syirik akbar mengeluarkan dari Islam, sedangkan syirik asghar tidak mengeluarkan dari Islam",
+          "Syirik akbar boleh dilakukan sesekali, syirik asghar tidak boleh",
+          "Syirik akbar tidak perlu tobat, syirik asghar wajib tobat",
+          "Syirik akbar hanya berupa ucapan, syirik asghar berupa keyakinan"
+        ],
+        answer: 0,
+        explanation: "Perbedaan pokoknya adalah status keislaman dan kekekalan di neraka: Syirik Akbar membatalkan keislaman dan kekal di neraka jika tidak bertobat, sedangkan Syirik Asghar mengurangi kesempurnaan tauhid."
+      },
+      {
+        q: "15. Langkah paling utama untuk menjaga kemurnian tauhid agar terhindar dari berbagai bentuk syirik adalah...",
+        options: [
+          "Mempelajari ilmu akidah yang benar, meluruskan niat ikhlas, dan memperbanyak doa perlindungan kepada Allah",
+          "Menjauhi seluruh kemajuan ilmu pengetahuan modern",
+          "Tidak bergaul dengan masyarakat sekitar sama sekali",
+          "Mengandalkan ramalan keberuntungan setiap pagi"
+        ],
+        answer: 0,
+        explanation: "Ilmu akidah yang sahih, keikhlasan niat (muraqabah), serta doa yang diajarkan Nabi saw. agar terhindar dari syirik besar maupun kecil adalah benteng utama tauhid."
+      }
+    ];
+
+    let userAnswers = new Array(quizQuestions.length).fill(null);
+
+    function renderQuiz() {
+      const container = document.getElementById("quiz-container");
+      container.innerHTML = "";
+
+      quizQuestions.forEach((item, qIndex) => {
+        const qCard = document.createElement("div");
+        qCard.className = "question-card";
+        qCard.id = `q-card-${qIndex}`;
+
+        let optionsHTML = "";
+        const letters = ["A", "B", "C", "D"];
+        item.options.forEach((optText, oIndex) => {
+          optionsHTML += `
+            <button class="option-btn" id="opt-${qIndex}-${oIndex}" onclick="selectOption(${qIndex}, ${oIndex})">
+              <strong>${letters[oIndex]}.</strong> ${optText}
+            </button>
+          `;
+        });
+
+        qCard.innerHTML = `
+          <div class="question-text">${item.q}</div>
+          <div class="options-list">${optionsHTML}</div>
+          <div class="explanation-box" id="exp-${qIndex}">
+            <strong>Pembahasan:</strong> ${item.explanation}
+          </div>
+        `;
+        container.appendChild(qCard);
+      });
+    }
+
+    function selectOption(qIndex, selectedIndex) {
+      // Cegah menjawab ulang soal yang sudah dijawab
+      if (userAnswers[qIndex] !== null) return;
+
+      userAnswers[qIndex] = selectedIndex;
+      const correctIndex = quizQuestions[qIndex].answer;
+
+      // Nonaktifkan semua tombol opsi pada soal ini
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById(`opt-${qIndex}-${i}`);
+        btn.disabled = true;
+        if (i === correctIndex) {
+          btn.classList.add("correct");
+        } else if (i === selectedIndex && selectedIndex !== correctIndex) {
+          btn.classList.add("wrong");
+        }
+      }
+
+      // Tampilkan pembahasan
+      const expBox = document.getElementById(`exp-${qIndex}`);
+      expBox.style.display = "block";
+      if (selectedIndex === correctIndex) {
+        expBox.innerHTML = `<span style="color:#15803d; font-weight:700;">✔ Jawaban Benar!</span><br><strong>Pembahasan:</strong> ${quizQuestions[qIndex].explanation}`;
+      } else {
+        expBox.innerHTML = `<span style="color:#b91c1c; font-weight:700;">✘ Jawaban Kurang Tepat.</span><br><strong>Pembahasan:</strong> ${quizQuestions[qIndex].explanation}`;
+      }
+
+      updateQuizStats();
+    }
+
+    function updateQuizStats() {
+      const answered = userAnswers.filter(a => a !== null).length;
+      const correct = userAnswers.reduce((acc, val, idx) => acc + (val === quizQuestions[idx].answer ? 1 : 0), 0);
+      const score = Math.round((correct / quizQuestions.length) * 100);
+
+      document.getElementById("quiz-answered-count").textContent = `Terjawab: ${answered} / ${quizQuestions.length} Soal`;
+      document.getElementById("quiz-live-score").textContent = `Skor Sementara: ${score}`;
+      return { answered, correct, score };
+    }
+
+    function finishQuiz() {
+      const { answered, correct, score } = updateQuizStats();
+      if (answered < quizQuestions.length) {
+        alert(`Kamu baru menjawab ${answered} dari ${quizQuestions.length} soal. Silakan lengkapi semua soal terlebih dahulu.`);
+        return;
+      }
+
+      const banner = document.getElementById("quiz-result-banner");
+      banner.style.display = "block";
+      document.getElementById("final-score-display").textContent = score;
+      document.getElementById("result-stats").textContent = `Jawaban Benar: ${correct} dari ${quizQuestions.length} soal`;
+
+      let motivation = "";
+      if (score >= 85) {
+        motivation = "MasyaAllah, luar biasa! Pemahamanmu tentang kemurnian tauhid dan bahaya syirik sangat baik. Pertahankan dan amalkan dalam kehidupan sehari-hari.";
+      } else if (score >= 70) {
+        motivation = "Alhamdulillah, hasil yang baik! Kamu sudah memahami konsep dasar syirik. Pelajari kembali bagian yang masih keliru agar pemahamanmu semakin kokoh.";
+      } else {
+        motivation = "Terus semangat belajar! Jangan berkecil hati, silakan baca kembali Menu Materi dan simak video pembelajaran lalu coba ulangi kuis ini.";
+      }
+      document.getElementById("result-motivation").textContent = motivation;
+      banner.scrollIntoView({ behavior: "smooth" });
+      updateEvaluationSummary();
+    }
+
+    function resetQuiz() {
+      userAnswers = new Array(quizQuestions.length).fill(null);
+      document.getElementById("quiz-result-banner").style.display = "none";
+      renderQuiz();
+      updateQuizStats();
+    }
+
+    /* ========================================================================
+       STUDI KASUS & REFLEKSI
+       ======================================================================== */
+    function saveCaseStudies() {
+      const c1 = document.getElementById("case1-answer").value.trim();
+      const c2 = document.getElementById("case2-answer").value.trim();
+      const c3 = document.getElementById("case3-answer").value.trim();
+
+      if (!c1 || !c2 || !c3) {
+        alert("Mohon lengkapi analisis ketiga studi kasus terlebih dahulu.");
+        return;
+      }
+      const msg = document.getElementById("case-save-msg");
+      msg.style.display = "block";
+      msg.textContent = "✔ Analisis ketiga studi kasus berhasil disimpan sementara. Lanjutkan ke menu Refleksi.";
+      updateEvaluationSummary();
+    }
+
+    function saveReflection() {
+      const r1 = document.getElementById("ref-1").value.trim();
+      const r2 = document.getElementById("ref-2").value.trim();
+      const r3 = document.getElementById("ref-3").value.trim();
+
+      if (!r1 || !r2 || !r3) {
+        alert("Mohon jawab ketiga pertanyaan refleksi terlebih dahulu.");
+        return;
+      }
+      const msg = document.getElementById("ref-save-msg");
+      msg.style.display = "block";
+      msg.textContent = "✔ Hasil refleksi berhasil disimpan sementara. Silakan buka menu Evaluasi & Kirim untuk mengirim laporan ke guru.";
+      updateEvaluationSummary();
+    }
+
+    function updateEvaluationSummary() {
+      const { correct, score } = updateQuizStats();
+      document.getElementById("eval-score").textContent = score;
+      document.getElementById("eval-correct").textContent = `${correct} / ${quizQuestions.length}`;
+
+      const cFilled = document.getElementById("case1-answer").value.trim() &&
+                      document.getElementById("case2-answer").value.trim() &&
+                      document.getElementById("case3-answer").value.trim();
+      document.getElementById("eval-case-status").textContent = cFilled ? "✔ Lengkap" : "Belum Lengkap";
+
+      const rFilled = document.getElementById("ref-1").value.trim() &&
+                      document.getElementById("ref-2").value.trim() &&
+                      document.getElementById("ref-3").value.trim();
+      document.getElementById("eval-ref-status").textContent = rFilled ? "✔ Lengkap" : "Belum Lengkap";
+    }
+
+    /* ========================================================================
+       PENGIRIMAN DATA KE GOOGLE SPREADSHEET VIA APPS SCRIPT
+       ======================================================================== */
+    async function submitToGoogleSheets() {
+      const nama = document.getElementById("student-name").value.trim();
+      const kelas = document.getElementById("student-class").value.trim();
+      const tanggal = document.getElementById("eval-date").value;
+      const { answered, correct, score } = updateQuizStats();
+
+      if (!nama || !kelas) {
+        alert("Nama Lengkap dan Kelas wajib diisi sebelum mengirim hasil pembelajaran.");
+        return;
+      }
+
+      if (answered < quizQuestions.length) {
+        alert("Silakan selesaikan seluruh 15 soal kuis terlebih dahulu.");
+        return;
+      }
+
+      const r1 = document.getElementById("ref-1").value.trim() || "-";
+      const r2 = document.getElementById("ref-2").value.trim() || "-";
+      const r3 = document.getElementById("ref-3").value.trim() || "-";
+      const hasilRefleksi = `1) Pemahaman Baru: ${r1} | 2) Pentingnya Tauhid: ${r2} | 3) Cara Menghindari Syirik: ${r3}`;
+
+      const c1 = document.getElementById("case1-answer").value.trim() || "-";
+      const c2 = document.getElementById("case2-answer").value.trim() || "-";
+      const c3 = document.getElementById("case3-answer").value.trim() || "-";
+      const hasilStudiKasus = `Kasus 1: ${c1} | Kasus 2: ${c2} | Kasus 3: ${c3}`;
+
+      const payload = {
+        nama: nama,
+        kelas: kelas,
+        tanggal: tanggal,
+        nilai_kuis: score,
+        jumlah_benar: `${correct} dari ${quizQuestions.length}`,
+        hasil_refleksi: hasilRefleksi,
+        hasil_studi_kasus: hasilStudiKasus
+      };
+
+      const btn = document.getElementById("btn-submit-sheet");
+      const statusBox = document.getElementById("submit-status");
+      btn.disabled = true;
+      btn.textContent = "⏳ Sedang mengirim data...";
+
+      try {
+        // Menggunakan mode no-cors agar kompatibel dengan endpoint Google Apps Script Web App
+        await fetch(CONFIG.URL_WEB_APP_SCRIPT, {
+          method: "POST",
+          mode: "no-cors",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(payload)
+        });
+
+        statusBox.style.display = "block";
+        statusBox.style.background = "#dcfce7";
+        statusBox.style.color = "#166534";
+        statusBox.innerHTML = `✔ Alhamdulillah, hasil pembelajaran atas nama <strong>${nama} (${kelas})</strong> telah berhasil dikirim ke Google Spreadsheet guru!`;
+      } catch (error) {
+        statusBox.style.display = "block";
+        statusBox.style.background = "#fee2e2";
+        statusBox.style.color = "#991b1b";
+        statusBox.textContent = "✘ Terjadi gangguan koneksi saat mengirim data. Periksa koneksi internet atau URL Web App guru.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "📤 Kirim Hasil Pembelajaran ke Guru";
+      }
+    }
+  </script>
+</body>
+</html>
